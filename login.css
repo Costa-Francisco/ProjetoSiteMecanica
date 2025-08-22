@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    background: url(img/imagem-login.png);
+    font-family: "Montserrat", sans-serif;;
+}
+
+.logo{
+ filter: brightness(0) saturate(100%) invert(72%) sepia(95%) saturate(1120%) hue-rotate(-10deg) brightness(100%) contrast(95%);
+ position: relative;
+ margin-top: -40px; 
+}
+
+#container{
+    position: relative;
+    top: 150px;
+    left: 350px;
+    width: 300px;
+    height: 400px;
+    border-radius: 10px;
+    background: #5b6b7b;
+}
+
+.login{
+    text-align: center;
+    color: #ffb200;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.input{
+    text-align: center;
+    margin-left: 45px;
+    margin-top: 10px;   
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Retirar a borda do input quando clica nele pra digitar*/
+.input:focus,
+.botao:focus{
+    outline: none;
+}
+
+.input:hover,
+.botao:hover{
+    cursor: pointer;
+}
+
+.esqueceuSenha{
+    color: #eaf2ff;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.cadastrar{
+    text-align: center;
+    color: #eaf2ff;
+}
+
+.botao{
+    margin: 20px;
+    margin-left: 50px;
+    width: 200px;
+    height: 30px;
+    background-color: #ffb200;
+    color: #0e2a3f;
+    border-radius: 10px;
+    border: none;
+}
+
+.link{
+    text-decoration: none;
+    color: #ffb200;
+}
+
+p{
+    text-align: center;
+}
+
+
+
